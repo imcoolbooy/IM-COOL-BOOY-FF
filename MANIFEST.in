@@ -1,0 +1,6 @@
+recursive-include IM_COOL_BOOY_FF/assets *
+recursive-include IM_COOL_BOOY_FF *.py
+include README.md
+include setup.cfg
+include LICENSE
+include pyproject.toml
